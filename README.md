@@ -18,7 +18,7 @@ Looking for summer 2027 internships in software, ML or embedded systems. [Linked
 
 - [eda-rl](https://github.com/Shash976/eda-rl): uses reinforcement learning to pick which chip design settings are worth a full build
 - [aim-sep](https://github.com/Shash976/aim-music-source-separation): splits recordings into instrument stems with Demucs and SAM Audio
-- [TinyVAD](https://github.com/Shash976/voice-ai): a small speech detector on a RISC-V core with a hardware accelerator, simulated and taken to chip layout (not fabricated)
+- [Voice AI](https://github.com/Shash976/voice-ai): the chip side of a local voice recorder. It listens for speech so a Raspberry Pi only has to wake up and transcribe when someone is talking. Simulated and taken to chip layout, not fabricated.
 - [ECL Interface](https://github.com/Shash976/ECLInterface): desktop app that reads light intensity from biosensor images and predicts concentration
 - [HealthSense](https://github.com/Shash976/health-sense): WiFi potentiostat with a Flutter app
 
