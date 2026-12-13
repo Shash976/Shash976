@@ -1,6 +1,6 @@
 # Shashwat Goel
 
-I'm a junior at Purdue studying computer science with an ECE minor, graduating in May 2028. I'm looking for summer 2027 internships in software, ML or embedded systems. [LinkedIn](https://www.linkedin.com/in/shashwat-goel/)
+I'm a junior at Purdue studying computer science with an ECE minor, graduating in May 2028. I'm looking for summer 2027 internships in software engineering and machine learning. [LinkedIn](https://www.linkedin.com/in/shashwat-goel/)
 
 ## Right now
 
@@ -9,15 +9,15 @@ I'm currently an undergraduate researcher in the Wu Lab at Purdue, working on ho
 ## Before
 
 - Machine Learning Intern, BirlaAI (AI arm of Aditya Birla Group): inference optimization for time series models
-- Software Engineering Intern, ParaScalr (AI for semiconductors startup): reinforcement learning for chip design
+- Software Engineering Intern, ParaScalr (AI for semiconductors startup): reinforcement learning software in Python for chip design
 
 ## Projects
 
-- [eda-rl](https://github.com/Shash976/eda-rl): uses reinforcement learning to pick which chip design settings are worth a full build
-- [aim-sep](https://github.com/Shash976/aim-music-source-separation): splits recordings into instrument stems with Demucs and SAM Audio
-- [Voice AI](https://github.com/Shash976/voice-ai): the chip design for a local voice recorder, where speech detection runs on the chip and a Raspberry Pi is only woken up to transcribe. It has been simulated and taken to layout, but not fabricated.
-- [ECL Interface](https://github.com/Shash976/ECLInterface): desktop app that reads light intensity from biosensor images and predicts concentration
-- [HealthSense](https://github.com/Shash976/health-sense): WiFi potentiostat with a Flutter app
+- [aim-sep](https://github.com/Shash976/aim-music-source-separation): Python package that splits recordings into instrument stems using Demucs and SAM Audio
+- [eda-rl](https://github.com/Shash976/eda-rl): Python tool that uses reinforcement learning to pick which chip design settings are worth a full build
+- [ECL Interface](https://github.com/Shash976/ECLInterface): desktop app that processes biosensor images with OpenCV and predicts concentration with scikit-learn models
+- [Voice AI](https://github.com/Shash976/voice-ai): local voice recorder project built around a small quantized speech detection model that tells a Raspberry Pi when to transcribe. The chip it targets is simulated, not fabricated.
+- [HealthSense](https://github.com/Shash976/health-sense): Flutter app and Arduino firmware for a WiFi potentiostat
 
 ## Publications and patent
 
