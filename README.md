@@ -8,7 +8,7 @@ I'm currently an undergraduate researcher in the Wu Lab at Purdue, working on ho
 
 ## Before
 
-- Machine Learning Intern, BirlaAI (AI arm of Aditya Birla Group): inference optimization for time series models
+- Machine Learning Intern, BirlaAI (AI arm of Aditya Birla Group): model compression and optimization for time series foundation models
 - Software Engineering Intern, ParaScalr (AI for semiconductors startup): reinforcement learning software in Python for chip design
 
 ## Projects
