@@ -1,13 +1,10 @@
 # Shashwat Goel
 
-I study computer science at Purdue with an ECE minor (May 2028). Most of what I build sits where software meets hardware: sensor tools, ML models and chip design automation.
-
-Looking for summer 2027 internships in software, ML or embedded systems. [LinkedIn](https://www.linkedin.com/in/shashwat-goel/)
+I'm a junior at Purdue studying computer science with an ECE minor, graduating in May 2028. I'm looking for summer 2027 internships in software, ML or embedded systems. [LinkedIn](https://www.linkedin.com/in/shashwat-goel/)
 
 ## Right now
 
-- Undergraduate researcher, Wu Lab at Purdue. I study how a person's pulse responds to music.
-- Source separation subteam lead, Purdue AI for Music. We pull single instruments out of full recordings.
+I'm currently an undergraduate researcher in the Wu Lab at Purdue, working on how pulse signals respond to music. I also lead the source separation subteam in Purdue AI for Music, where we're trying to separate instruments from full recordings so they're easier to transcribe.
 
 ## Before
 
@@ -18,7 +15,7 @@ Looking for summer 2027 internships in software, ML or embedded systems. [Linked
 
 - [eda-rl](https://github.com/Shash976/eda-rl): uses reinforcement learning to pick which chip design settings are worth a full build
 - [aim-sep](https://github.com/Shash976/aim-music-source-separation): splits recordings into instrument stems with Demucs and SAM Audio
-- [Voice AI](https://github.com/Shash976/voice-ai): the chip side of a local voice recorder. It listens for speech so a Raspberry Pi only has to wake up and transcribe when someone is talking. Simulated and taken to chip layout, not fabricated.
+- [Voice AI](https://github.com/Shash976/voice-ai): the chip design for a local voice recorder, where speech detection runs on the chip and a Raspberry Pi is only woken up to transcribe. It has been simulated and taken to layout, but not fabricated.
 - [ECL Interface](https://github.com/Shash976/ECLInterface): desktop app that reads light intensity from biosensor images and predicts concentration
 - [HealthSense](https://github.com/Shash976/health-sense): WiFi potentiostat with a Flutter app
 
